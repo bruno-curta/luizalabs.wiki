@@ -1,0 +1,7 @@
+Para este desafio do Luizalabs, primeiramente foi realizada uma análise exploratória dos dados, para se familiarizar com os dados, entender como abordar o problema.
+
+Para atender ao primeiro requerimento, de fazer uma classificação não supervisionada, foi aplicada uma técnica de análise de cluster, para segmentar a base em grupos homogêneos de produtos. Foi testado a possibilidade de usar o Kmodes, usando variáveis categóricas, como canal de compraou até mesmo a categoria, para incluir na análise de segmentação, mas não se obtiveram bons resultados.
+
+Para definir o melhor número de grupos da análise de cluster foi utilizado o método de cotovelo (Elbow Method), o qual sugere que se não há uma redução nas distâncias entre as observações e o centroid do cluster, então não haveria porque aumentar o número de grupos analisados.
+
+À partir da definição dos grupos partiu-se para a modelagem para predição da demanda nos meses especificados, a qual foi desenvolvida com a metodologia de series temporais. Esta metodologia se baseia no passado para prever o futuro. O método utilizado foi aplicado de forma simplista, podendo ser aprimorado para obtenção de melhores resultados. Os indicadores de erro das projeções se mostraram um tanto quanto altos, sendo necessário uma revisão da metodologia para melhorar as estimativas. Com mais tempo poderia ser estudado um modelo VAR multivariado ou algum modelo econométrico que pudesse melhorar a precisão das projeções ao adicionar variáveis externas, como indicadores econômicos ou de tendência do mercado.
